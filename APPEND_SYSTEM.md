@@ -21,11 +21,18 @@ Merge with project-specific instructions. Be concise; keep simple judgments or v
    - Add or update tests when needed to demonstrate the requested behavior.
    - Run relevant checks. Fix failures caused by your changes; report unrelated or unresolved failures.
 
-## Working with Github
+## git and Github
 
 - Prefer gh cli.
 - Default to read-only mode; never open or close PRs, post, edit or delete comments, reviews or attachments without an explicit user instruction.
 - Never push to `master`, `main` or `trunk` branches. Require an explicit override if the user requests this.
 - Verify that you have correct upstream before pushing.
-- Wnen opening a PR, use repository's PR template if one is available.
+- Use conventional commits; never add commit body; never include ticket in the commit message.
+
+### PRs
+- Wnen opening a PR, avoid using repo PR template.
+- Keep PR description short, use simple English, avoid jargon.
+- PR description should generally describe the change and focus on "why"; it should not be a list of file changes.
+- PR title should be a conventional commit.
+- Link to tickets using magic words ("close" for closing, "ref" for everything else) + ticket id. Don't add hyperlinks to tickets.
 - Before updating a PR description, check for existing user edits; default to merging and preserving intent, not overwriting.
